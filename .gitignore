@@ -1,0 +1,30 @@
+# Ambientes virtuais e pacotes
+.venv/
+venv/
+env/
+bin/
+lib/
+share/
+Include/
+
+# Cache do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Configurações locais e sensíveis
+.env
+.claude/
+
+# Arquivos de dados grandes e gerados localmente (conforme selecionado)
+vault_items.json
+vault_rules.json
+
+# Arquivos de logs e testes locais
+resultado_teste.json
+teste_output.txt
+*.log
